@@ -1,19 +1,19 @@
 self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
-    "revision": "9c5e838f4f5bc11e2787db621e63fa2d",
+    "revision": "ae49bff092c4bb12c6528316eb8b3282",
     "url": "./index.html"
   },
   {
-    "revision": "cf7a2184e4770f9c62e7",
-    "url": "./static/css/main.1a76d015.chunk.css"
+    "revision": "8095a0244e0bc48573a3",
+    "url": "./static/css/main.4354cf50.chunk.css"
   },
   {
-    "revision": "23eaab2d0264d68b4f78",
-    "url": "./static/js/2.e00ed09d.chunk.js"
+    "revision": "8690ae70ca58bf934b77",
+    "url": "./static/js/2.5b1c0188.chunk.js"
   },
   {
-    "revision": "cf7a2184e4770f9c62e7",
-    "url": "./static/js/main.4305a89a.chunk.js"
+    "revision": "8095a0244e0bc48573a3",
+    "url": "./static/js/main.7c3de423.chunk.js"
   },
   {
     "revision": "bfba2a34f9928e5e0d9c",
@@ -80,8 +80,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "./static/media/blogs_image.058eca4c.svg"
   },
   {
-    "revision": "a4d29d25e916183052aad7d5aa7be3d8",
-    "url": "./static/media/caddesignimage.a4d29d25.svg"
+    "revision": "5ebce4c29c604bc5407c7f8d341ca48b",
+    "url": "./static/media/board_counting.5ebce4c2.mp4"
+  },
+  {
+    "revision": "66dc5d3b40e599ec569981662d293471",
+    "url": "./static/media/caddesignimage.66dc5d3b.svg"
   },
   {
     "revision": "1813bd6fab7419e563054df8159d4ec5",
@@ -98,6 +102,10 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
     "revision": "5f915405511f649dad433a6db9adbff4",
     "url": "./static/media/contactMail.5f915405.png"
+  },
+  {
+    "revision": "4e8f6a82a3d073e03159e203f6e89ce8",
+    "url": "./static/media/cpu_block_diagram.4e8f6a82.svg"
   },
   {
     "revision": "ebf35d7f33ebbd4a4c6cff7e66e21fdb",
@@ -122,6 +130,10 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
     "revision": "e1f41037e98dd6452f64cac91676438b",
     "url": "./static/media/embedded_systems_emblem.e1f41037.png"
+  },
+  {
+    "revision": "9509d908f202d0d5adf21dfe577597e5",
+    "url": "./static/media/enclosure_cad.9509d908.png"
   },
   {
     "revision": "a00ede3f70759480e81f14f203edaa51",
@@ -240,6 +252,10 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "./static/media/manOnTable.83ac24fb.svg"
   },
   {
+    "revision": "02d9845f6d47fe6e63a2e16634887f1c",
+    "url": "./static/media/milo_desk.02d9845f.jpg"
+  },
+  {
     "revision": "069938a84edd6ebf383c318e9feb5d4c",
     "url": "./static/media/muffito_logo.069938a8.png"
   },
@@ -284,7 +300,11 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "./static/media/ui_ux_design.d6363089.svg"
   },
   {
-    "revision": "5ad61e42a00e946cd57f6c790a4d10ba",
-    "url": "./static/media/verilog.5ad61e42.svg"
+    "revision": "ea12fa90fabcd11df04d36bc757b4116",
+    "url": "./static/media/verilog.ea12fa90.svg"
+  },
+  {
+    "revision": "9fa44555a7e25893fd2cf80f9cc37824",
+    "url": "./static/media/waveform.9fa44555.png"
   }
 ]);
